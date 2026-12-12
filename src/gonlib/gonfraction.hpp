@@ -145,7 +145,7 @@ namespace gon {
                     T num = a.numer / gc;
                     T den = b.denom / gc;
 
-                    gc = fraction_base::gcd(a.numer, b.denom);
+                    gc = fraction_base::gcd(a.denom, b.numer);
                     num *= b.numer / gc;
                     den *= a.denom / gc;
 
@@ -175,10 +175,10 @@ namespace gon {
                     return fraction_base(-numer, denom);
                 }
                 fraction_base& operator++() {
-                    return *this + 1;
+                    return *this += 1;
                 }
                 fraction_base& operator--() {
-                    return *this - 1;
+                    return *this -= 1;
                 }
                 
                 
