@@ -105,7 +105,7 @@ namespace gon {
                 bool equals(const fraction_base& b) const {
                     return numer == b.numer && denom == b.denom;
                 }
-                T compre(const fraction_base& b) {
+                T compre(const fraction_base& b) const {
                     T lc = lcm(denom, b.denom);
 
                     return (lc / denom) * numer - (lc / b.denom) * b.numer;
