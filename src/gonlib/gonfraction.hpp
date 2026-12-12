@@ -12,6 +12,9 @@ namespace gon {
                 fraction_base(T n, T d) {
                     set(n, d);
                 }
+                fraction_base(T n) {
+                    set(n, 1);
+                }
                 fraction_base(const fraction_base& a) {
                     set(a);
                 }
